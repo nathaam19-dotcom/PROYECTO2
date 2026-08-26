@@ -23,14 +23,14 @@
     ],
     "screenshots": [
         {
-            "src": "assets/screenshotnarrow.png",
+            "src": "assets/narrow.png",
             "sizes": "361x742",
             "type": "image/png",
             "form_factor": "narrow"
         },
         {
-            "src": "assets/screenshotwide.png",
-            "sizes": "1912x902",
+            "src": "assets/wide.png",
+            "sizes": "1600x754",
             "type": "image/png",
             "form_factor": "wide"
         }
